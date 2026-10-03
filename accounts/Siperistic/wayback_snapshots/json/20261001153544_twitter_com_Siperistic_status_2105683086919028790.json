@@ -1,0 +1,186 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1191237542797959168",
+    "conversation_id": "2105682782299250954",
+    "created_at": "2026-10-01T15:35:44.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-01T16:35:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105683086919028790"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2105683086919028790",
+    "in_reply_to_user_id": "1191237542797959168",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105682782299250954",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "感觉很对不起我朋友啊😭😭晚上应该一起去吃饭的但是头天晚上我问到了我高中同学恰好加班没回去然后约了饭orz，晚上就跑到佛山这边来吃饭然后就住在附近了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1191237542797959168",
+        "conversation_id": "2105682782299250954",
+        "created_at": "2026-10-01T15:35:44.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T16:35:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105683086919028790"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2105683086919028790",
+        "in_reply_to_user_id": "1191237542797959168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105682782299250954",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "感觉很对不起我朋友啊😭😭晚上应该一起去吃饭的但是头天晚上我问到了我高中同学恰好加班没回去然后约了饭orz，晚上就跑到佛山这边来吃饭然后就住在附近了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1191237542797959168",
+        "conversation_id": "2105682782299250954",
+        "created_at": "2026-10-01T15:34:31.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T16:34:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105682782299250954"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2105682782299250954",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "day6 广州 10.1\n今日是悠闲的休息日\n早上九点多起来在酒店吃个早餐\n然后蹲点去把衣服洗了然后烘干\n原本下午打算去青旅的\n然后在我在青旅大厅嗦面的时候\n朋友问我要不要去他家长辈家里住\n长辈都回老家了所以家里没人\n然后我背着大包小包就去找他了\n下午两个人打了一下午高达对战\n俺一直被虐orz\n游戏苦手"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-11-04T06:15:50.000Z",
+        "description": "好想养只猫猫啊//是一个很爱看云拍云的人//很拧巴的人//infp//似乎是个很消极的人//喜欢看大家的碎碎念日常//喜欢到处跑去评论//欲窥天地                           匿名信箱欢迎提问~https://t.co/d5X5RjhXaU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/siperistic53283",
+                "end": 132,
+                "expanded_url": "http://ngl.link/siperistic53283",
+                "start": 109,
+                "url": "https://t.co/d5X5RjhXaU"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "google.com",
+                "end": 23,
+                "expanded_url": "http://www.google.com",
+                "start": 0,
+                "url": "https://t.co/wHF6m2Z9XX"
+              }
+            ]
+          }
+        },
+        "id": "1191237542797959168",
+        "is_identity_verified": false,
+        "location": "星河",
+        "most_recent_tweet_id": "2105683086919028790",
+        "name": "Siper",
+        "pinned_tweet_id": "1851481166446199274",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1191237542797959168/1619494751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1801275991010299905/UGGAiw5g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 273,
+          "following_count": 689,
+          "like_count": 2744,
+          "listed_count": 3,
+          "media_count": 630,
+          "tweet_count": 8186
+        },
+        "url": "https://t.co/wHF6m2Z9XX",
+        "username": "Siperistic",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

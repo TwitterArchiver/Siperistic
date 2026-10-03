@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105307308448530432",
+        "3_2105307308452704256",
+        "3_2105307308469399552",
+        "3_2105307308507213824"
+      ]
+    },
+    "author_id": "1191237542797959168",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2105307334050467877",
+    "created_at": "2026-09-30T14:42:37.000Z",
+    "display_text_range": [
+      0,
+      155
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T15:42:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2105307334050467877"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/gbEI59fdka",
+          "end": 179,
+          "expanded_url": "https://x.com/Siperistic/status/2105307334050467877/photo/1",
+          "media_key": "3_2105307308448530432",
+          "start": 156,
+          "url": "https://t.co/gbEI59fdka"
+        },
+        {
+          "display_url": "pic.x.com/gbEI59fdka",
+          "end": 179,
+          "expanded_url": "https://x.com/Siperistic/status/2105307334050467877/photo/1",
+          "media_key": "3_2105307308452704256",
+          "start": 156,
+          "url": "https://t.co/gbEI59fdka"
+        },
+        {
+          "display_url": "pic.x.com/gbEI59fdka",
+          "end": 179,
+          "expanded_url": "https://x.com/Siperistic/status/2105307334050467877/photo/1",
+          "media_key": "3_2105307308469399552",
+          "start": 156,
+          "url": "https://t.co/gbEI59fdka"
+        },
+        {
+          "display_url": "pic.x.com/gbEI59fdka",
+          "end": 179,
+          "expanded_url": "https://x.com/Siperistic/status/2105307334050467877/photo/1",
+          "media_key": "3_2105307308507213824",
+          "start": 156,
+          "url": "https://t.co/gbEI59fdka"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105307334050467877",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2105307308448530432"
+      },
+      {
+        "media_key": "3_2105307308452704256"
+      },
+      {
+        "media_key": "3_2105307308469399552"
+      },
+      {
+        "media_key": "3_2105307308507213824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "day5 广州 9.30\n下午逛了三个地方\n动漫星城-地王广场-东山口\n前面两个不愧是二次元中心啊狂喜\np3看到了可爱的霓虹没忍住\np4孤独摇滚的拍立得开出了凉前辈和喜多\np1是下午拍到了广州很好的天气\np2是朋友带我去吃了牛排\n刀叉拿手上好别扭但是肉很好吃\n在老城区逛了逛得知了东山少爷这个称呼 环境确实好啊 https://t.co/gbEI59fdka"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2105307308448530432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTeN17cbwAA-K6G.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2105307308452704256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTeN17dbcAAA_nC.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2105307308469399552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTeN17haMAA1AwF.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2105307308507213824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTeN17qbMAAIdya.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105307308448530432",
+            "3_2105307308452704256",
+            "3_2105307308469399552",
+            "3_2105307308507213824"
+          ]
+        },
+        "author_id": "1191237542797959168",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2105307334050467877",
+        "created_at": "2026-09-30T14:42:37.000Z",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T15:42:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105307334050467877"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gbEI59fdka",
+              "end": 179,
+              "expanded_url": "https://x.com/Siperistic/status/2105307334050467877/photo/1",
+              "media_key": "3_2105307308448530432",
+              "start": 156,
+              "url": "https://t.co/gbEI59fdka"
+            },
+            {
+              "display_url": "pic.x.com/gbEI59fdka",
+              "end": 179,
+              "expanded_url": "https://x.com/Siperistic/status/2105307334050467877/photo/1",
+              "media_key": "3_2105307308452704256",
+              "start": 156,
+              "url": "https://t.co/gbEI59fdka"
+            },
+            {
+              "display_url": "pic.x.com/gbEI59fdka",
+              "end": 179,
+              "expanded_url": "https://x.com/Siperistic/status/2105307334050467877/photo/1",
+              "media_key": "3_2105307308469399552",
+              "start": 156,
+              "url": "https://t.co/gbEI59fdka"
+            },
+            {
+              "display_url": "pic.x.com/gbEI59fdka",
+              "end": 179,
+              "expanded_url": "https://x.com/Siperistic/status/2105307334050467877/photo/1",
+              "media_key": "3_2105307308507213824",
+              "start": 156,
+              "url": "https://t.co/gbEI59fdka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105307334050467877",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2105307308448530432"
+          },
+          {
+            "media_key": "3_2105307308452704256"
+          },
+          {
+            "media_key": "3_2105307308469399552"
+          },
+          {
+            "media_key": "3_2105307308507213824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "day5 广州 9.30\n下午逛了三个地方\n动漫星城-地王广场-东山口\n前面两个不愧是二次元中心啊狂喜\np3看到了可爱的霓虹没忍住\np4孤独摇滚的拍立得开出了凉前辈和喜多\np1是下午拍到了广州很好的天气\np2是朋友带我去吃了牛排\n刀叉拿手上好别扭但是肉很好吃\n在老城区逛了逛得知了东山少爷这个称呼 环境确实好啊 https://t.co/gbEI59fdka"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-11-04T06:15:50.000Z",
+        "description": "好想养只猫猫啊//是一个很爱看云拍云的人//很拧巴的人//infp//似乎是个很消极的人//喜欢看大家的碎碎念日常//喜欢到处跑去评论//欲窥天地                           匿名信箱欢迎提问~https://t.co/d5X5RjhXaU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/siperistic53283",
+                "end": 132,
+                "expanded_url": "http://ngl.link/siperistic53283",
+                "start": 109,
+                "url": "https://t.co/d5X5RjhXaU"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "google.com",
+                "end": 23,
+                "expanded_url": "http://www.google.com",
+                "start": 0,
+                "url": "https://t.co/wHF6m2Z9XX"
+              }
+            ]
+          }
+        },
+        "id": "1191237542797959168",
+        "is_identity_verified": false,
+        "location": "星河",
+        "most_recent_tweet_id": "2105307334050467877",
+        "name": "Siper",
+        "pinned_tweet_id": "1851481166446199274",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1191237542797959168/1619494751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1801275991010299905/UGGAiw5g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 271,
+          "following_count": 690,
+          "like_count": 2744,
+          "listed_count": 3,
+          "media_count": 630,
+          "tweet_count": 8181
+        },
+        "url": "https://t.co/wHF6m2Z9XX",
+        "username": "Siperistic",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
