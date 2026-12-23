@@ -1,0 +1,200 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1191237542797959168",
+    "conversation_id": "2107669449126076427",
+    "created_at": "2026-10-07T04:38:01.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T05:38:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107691896080629896"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2107691896080629896",
+    "in_reply_to_user_id": "1191237542797959168",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107669449126076427",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有阳光但不明媚，和我现在的心情很像。午餐炒饭太咸甜品太甜，下了地铁唯一一辆共享单车，明明我就在旁边被一个女士冲刺上去占据了，走前一段路扫了另一辆开到索道那里发现不给停，又掉头骑回去大几百米"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1191237542797959168",
+        "conversation_id": "2107669449126076427",
+        "created_at": "2026-10-07T04:38:01.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T05:38:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107691896080629896"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107691896080629896",
+        "in_reply_to_user_id": "1191237542797959168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107669449126076427",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有阳光但不明媚，和我现在的心情很像。午餐炒饭太咸甜品太甜，下了地铁唯一一辆共享单车，明明我就在旁边被一个女士冲刺上去占据了，走前一段路扫了另一辆开到索道那里发现不给停，又掉头骑回去大几百米"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1191237542797959168",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2107669449126076427",
+        "created_at": "2026-10-07T03:08:49.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T04:08:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107669449126076427"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107669449126076427",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天是最后一天了\n结果终于阳光明媚了\n前面几天阴雨天给我整忧郁了\n就把晴天当作送别吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-11-04T06:15:50.000Z",
+        "description": "好想养只猫猫啊//是一个很爱看云拍云的人//很拧巴的人//infp//似乎是个很消极的人//喜欢看大家的碎碎念日常//喜欢到处跑去评论//欲窥天地                           匿名信箱欢迎提问~https://t.co/d5X5RjhXaU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/siperistic53283",
+                "end": 132,
+                "expanded_url": "http://ngl.link/siperistic53283",
+                "start": 109,
+                "url": "https://t.co/d5X5RjhXaU"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "google.com",
+                "end": 23,
+                "expanded_url": "http://www.google.com",
+                "start": 0,
+                "url": "https://t.co/wHF6m2Z9XX"
+              }
+            ]
+          }
+        },
+        "id": "1191237542797959168",
+        "is_identity_verified": false,
+        "location": "星河",
+        "most_recent_tweet_id": "2107691896080629896",
+        "name": "Siper",
+        "pinned_tweet_id": "1851481166446199274",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1191237542797959168/1619494751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1801275991010299905/UGGAiw5g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 313,
+          "following_count": 693,
+          "like_count": 2834,
+          "listed_count": 3,
+          "media_count": 650,
+          "tweet_count": 8303
+        },
+        "url": "https://t.co/wHF6m2Z9XX",
+        "username": "Siperistic",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

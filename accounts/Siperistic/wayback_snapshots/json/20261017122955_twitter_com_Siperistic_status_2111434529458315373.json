@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1191237542797959168",
+    "conversation_id": "2111269579154661657",
+    "created_at": "2026-10-17T12:29:55.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T13:29:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111434529458315373"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2062182008277893120",
+          "start": 0,
+          "username": "MTear0702"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111434529458315373",
+    "in_reply_to_user_id": "2062182008277893120",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111269579154661657",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MTear0702 很萌啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111269565930037248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUy8e_ZaYAAdBaF.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1191237542797959168",
+        "conversation_id": "2111269579154661657",
+        "created_at": "2026-10-17T12:29:55.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T13:29:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111434529458315373"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2062182008277893120",
+              "start": 0,
+              "username": "MTear0702"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111434529458315373",
+        "in_reply_to_user_id": "2062182008277893120",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111269579154661657",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MTear0702 很萌啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111269565930037248"
+          ]
+        },
+        "author_id": "2062182008277893120",
+        "conversation_id": "2111269579154661657",
+        "created_at": "2026-10-17T01:34:27.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T02:34:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111269579154661657"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wxnu2XifPp",
+              "end": 99,
+              "expanded_url": "https://x.com/MTear0702/status/2111269579154661657/photo/1",
+              "media_key": "3_2111269565930037248",
+              "start": 76,
+              "url": "https://t.co/wxnu2XifPp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111269579154661657",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111269565930037248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2828,
+          "like_count": 184,
+          "quote_count": 0,
+          "reply_count": 39,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我靠，主播这一期也太权威了吧，我靠。还有这个建模啊，也是非常的牛逼啊，非常的那个兄弟们。简直就是太萌了吧，这个主播简直就是九亿少男少女的偶像啊，卧槽。 https://t.co/wxnu2XifPp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-11-04T06:15:50.000Z",
+        "description": "好想养只猫猫啊//是一个很爱看云拍云的人//很拧巴的人//infp//似乎是个很消极的人//喜欢看大家的碎碎念日常//喜欢到处跑去评论//欲窥天地                           匿名信箱欢迎提问~https://t.co/d5X5RjhXaU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/siperistic53283",
+                "end": 132,
+                "expanded_url": "http://ngl.link/siperistic53283",
+                "start": 109,
+                "url": "https://t.co/d5X5RjhXaU"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "google.com",
+                "end": 23,
+                "expanded_url": "http://www.google.com",
+                "start": 0,
+                "url": "https://t.co/wHF6m2Z9XX"
+              }
+            ]
+          }
+        },
+        "id": "1191237542797959168",
+        "is_identity_verified": false,
+        "location": "星河",
+        "most_recent_tweet_id": "2111434529458315373",
+        "name": "Siper",
+        "pinned_tweet_id": "1851481166446199274",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1191237542797959168/1619494751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1801275991010299905/UGGAiw5g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 320,
+          "following_count": 705,
+          "like_count": 3079,
+          "listed_count": 3,
+          "media_count": 663,
+          "tweet_count": 8561
+        },
+        "url": "https://t.co/wHF6m2Z9XX",
+        "username": "Siperistic",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-03T14:39:21.000Z",
+        "description": "瓢虫奶娃在控制这个帐号\n平时喜欢乱说话",
+        "id": "2062182008277893120",
+        "is_identity_verified": false,
+        "location": "你们给我搞点私信来呀",
+        "most_recent_tweet_id": "2111425417345425881",
+        "name": "ZZZ",
+        "pinned_tweet_id": "2110238506996162685",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2062182008277893120/1790178701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106626285758033920/pJl7OGod_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1533,
+          "following_count": 23,
+          "like_count": 1106,
+          "listed_count": 2,
+          "media_count": 13,
+          "tweet_count": 44
+        },
+        "url": "",
+        "username": "MTear0702",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

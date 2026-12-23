@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1191237542797959168",
+    "conversation_id": "2106350394817511815",
+    "created_at": "2026-10-03T11:50:20.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T12:50:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106351140292165693"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2106351140292165693",
+    "in_reply_to_user_id": "1191237542797959168",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106350394817511815",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "p2是去了朋友推荐的伯友茶记，说是量大管饱性价比很高，但是可惜他没空所以我独自去干饭了。上来了之后确实量很大啊！不过味道的话中规中矩吧。还发生了个比较尴尬的事情，桌子上的那杯水我以为是店员拿来的柠檬茶水所以拿起来喝了，后来店员去隔壁桌送水的时候说这是涮餐具的我才回忆起这个传统🫪😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2106350385653043200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtChA1bUAAMr9X.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2106350385644601344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtChAzagAADa7k.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1191237542797959168",
+        "conversation_id": "2106350394817511815",
+        "created_at": "2026-10-03T11:50:20.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T12:50:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106351140292165693"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106351140292165693",
+        "in_reply_to_user_id": "1191237542797959168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106350394817511815",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "p2是去了朋友推荐的伯友茶记，说是量大管饱性价比很高，但是可惜他没空所以我独自去干饭了。上来了之后确实量很大啊！不过味道的话中规中矩吧。还发生了个比较尴尬的事情，桌子上的那杯水我以为是店员拿来的柠檬茶水所以拿起来喝了，后来店员去隔壁桌送水的时候说这是涮餐具的我才回忆起这个传统🫪😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106350385653043200",
+            "3_2106350385644601344"
+          ]
+        },
+        "author_id": "1191237542797959168",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2106350394817511815",
+        "created_at": "2026-10-03T11:47:22.000Z",
+        "display_text_range": [
+          0,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T12:47:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106350394817511815"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ESATYgo7ST",
+              "end": 177,
+              "expanded_url": "https://x.com/Siperistic/status/2106350394817511815/photo/1",
+              "media_key": "3_2106350385653043200",
+              "start": 154,
+              "url": "https://t.co/ESATYgo7ST"
+            },
+            {
+              "display_url": "pic.x.com/ESATYgo7ST",
+              "end": 177,
+              "expanded_url": "https://x.com/Siperistic/status/2106350394817511815/photo/1",
+              "media_key": "3_2106350385644601344",
+              "start": 154,
+              "url": "https://t.co/ESATYgo7ST"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106350394817511815",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106350385653043200"
+          },
+          {
+            "media_key": "3_2106350385644601344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "day8 广州 10.3\n今天的主要日程还是逛展子吧\np1中午在住的附近吃了碗云吞面\n虾很香 汤很好喝 面也很有口感\n下午和朋友在cicf展子逛了逛\n普通票入场要好久啊\n拐来拐去到场馆用了半个多小时\n看到了很多可爱芙芙但是社恐发作不敢集邮\n蹲在角落里给群友扣字还被骂怂b了\n外场因为时间和天气原因就没去逛了 https://t.co/ESATYgo7ST"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-11-04T06:15:50.000Z",
+        "description": "好想养只猫猫啊//是一个很爱看云拍云的人//很拧巴的人//infp//似乎是个很消极的人//喜欢看大家的碎碎念日常//喜欢到处跑去评论//欲窥天地                           匿名信箱欢迎提问~https://t.co/d5X5RjhXaU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/siperistic53283",
+                "end": 132,
+                "expanded_url": "http://ngl.link/siperistic53283",
+                "start": 109,
+                "url": "https://t.co/d5X5RjhXaU"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "google.com",
+                "end": 23,
+                "expanded_url": "http://www.google.com",
+                "start": 0,
+                "url": "https://t.co/wHF6m2Z9XX"
+              }
+            ]
+          }
+        },
+        "id": "1191237542797959168",
+        "is_identity_verified": false,
+        "location": "星河",
+        "most_recent_tweet_id": "2106351140292165693",
+        "name": "Siper",
+        "pinned_tweet_id": "1851481166446199274",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1191237542797959168/1619494751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1801275991010299905/UGGAiw5g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 297,
+          "following_count": 691,
+          "like_count": 2773,
+          "listed_count": 3,
+          "media_count": 634,
+          "tweet_count": 8219
+        },
+        "url": "https://t.co/wHF6m2Z9XX",
+        "username": "Siperistic",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

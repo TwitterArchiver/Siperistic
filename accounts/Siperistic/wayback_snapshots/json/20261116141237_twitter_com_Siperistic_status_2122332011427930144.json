@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1191237542797959168",
+    "conversation_id": "2122291167748636846",
+    "created_at": "2026-11-16T14:12:37.000Z",
+    "display_text_range": [
+      8,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T15:12:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122332011427930144"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2120867855583281152",
+          "start": 0,
+          "username": "m1nknm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122332011427930144",
+    "in_reply_to_user_id": "2120867855583281152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122291167748636846",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@m1nknm 这么厉害兔神！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1264,
+        "media_key": "3_2122291132193533952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPkilRbcAA8TuM.jpg",
+        "width": 2780
+      },
+      {
+        "height": 1264,
+        "media_key": "3_2122291153269870592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPkjzya0AAFn3W.jpg",
+        "width": 2780
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1191237542797959168",
+        "conversation_id": "2122291167748636846",
+        "created_at": "2026-11-16T14:12:37.000Z",
+        "display_text_range": [
+          8,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T15:12:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122332011427930144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2120867855583281152",
+              "start": 0,
+              "username": "m1nknm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122332011427930144",
+        "in_reply_to_user_id": "2120867855583281152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122291167748636846",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@m1nknm 这么厉害兔神！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122291132193533952",
+            "3_2122291153269870592"
+          ]
+        },
+        "author_id": "2120867855583281152",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122291167748636846",
+        "created_at": "2026-11-16T11:30:19.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T12:30:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122291167748636846"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/g26TPHfePt",
+              "end": 77,
+              "expanded_url": "https://x.com/m1nknm/status/2122291167748636846/photo/1",
+              "media_key": "3_2122291132193533952",
+              "start": 54,
+              "url": "https://t.co/g26TPHfePt"
+            },
+            {
+              "display_url": "pic.x.com/g26TPHfePt",
+              "end": 77,
+              "expanded_url": "https://x.com/m1nknm/status/2122291167748636846/photo/2",
+              "media_key": "3_2122291153269870592",
+              "start": 54,
+              "url": "https://t.co/g26TPHfePt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122291167748636846",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122291132193533952"
+          },
+          {
+            "media_key": "3_2122291153269870592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 86,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "翻相册的时候翻到了上赛季打的段位，突然想起来这个赛季都没怎么打，王者才刚刚40星，好吧好吧，我要开始努力了 https://t.co/g26TPHfePt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-11-04T06:15:50.000Z",
+        "description": "好想养只猫猫啊//是一个很爱看云拍云的人//很拧巴的人//infp//似乎是个很消极的人//喜欢看大家的碎碎念日常//喜欢到处跑去评论//欲窥天地 匿名信箱欢迎提问~ https://t.co/Nm3yCUwEqk",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/siper39724",
+                "end": 107,
+                "expanded_url": "https://ngl.link/siper39724",
+                "start": 84,
+                "url": "https://t.co/Nm3yCUwEqk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "google.com",
+                "end": 23,
+                "expanded_url": "http://www.google.com",
+                "start": 0,
+                "url": "https://t.co/wHF6m2YC8p"
+              }
+            ]
+          }
+        },
+        "id": "1191237542797959168",
+        "is_identity_verified": false,
+        "location": "星河",
+        "most_recent_tweet_id": "2122332011427930144",
+        "name": "Siper",
+        "pinned_tweet_id": "2118724118405345614",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1191237542797959168/1619494751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1801275991010299905/UGGAiw5g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 335,
+          "following_count": 767,
+          "like_count": 3843,
+          "listed_count": 3,
+          "media_count": 700,
+          "tweet_count": 9216
+        },
+        "url": "https://t.co/wHF6m2YC8p",
+        "username": "Siperistic",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-12T13:18:58.000Z",
+        "description": "目前17岁！\n欢迎大家来和我交朋友！",
+        "id": "2120867855583281152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122331408547143867",
+        "name": "惟",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120869355055394816/ZysWL-xN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 61,
+          "following_count": 86,
+          "like_count": 853,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 170
+        },
+        "url": "",
+        "username": "m1nknm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

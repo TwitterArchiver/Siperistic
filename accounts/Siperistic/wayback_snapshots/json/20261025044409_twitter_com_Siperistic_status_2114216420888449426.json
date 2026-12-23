@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1191237542797959168",
+    "conversation_id": "2113974706969907527",
+    "created_at": "2026-10-25T04:44:09.000Z",
+    "display_text_range": [
+      17,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T05:44:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114216420888449426"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1808125414503862272",
+          "start": 0,
+          "username": "bGlIg1YXPf95103"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114216420888449426",
+    "in_reply_to_user_id": "1808125414503862272",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113974706969907527",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bGlIg1YXPf95103 很棒啊，要自信捏"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1564,
+        "media_key": "3_2113974690746388480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVZYx-oa0AAVBjw.jpg",
+        "width": 1153
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1191237542797959168",
+        "conversation_id": "2113974706969907527",
+        "created_at": "2026-10-25T04:44:09.000Z",
+        "display_text_range": [
+          17,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T05:44:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114216420888449426"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1808125414503862272",
+              "start": 0,
+              "username": "bGlIg1YXPf95103"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114216420888449426",
+        "in_reply_to_user_id": "1808125414503862272",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113974706969907527",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bGlIg1YXPf95103 很棒啊，要自信捏"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113974690746388480"
+          ]
+        },
+        "author_id": "1808125414503862272",
+        "conversation_id": "2113974706969907527",
+        "created_at": "2026-10-24T12:43:40.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T13:43:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113974706969907527"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/285D1LvNUl",
+              "end": 164,
+              "expanded_url": "https://x.com/bGlIg1YXPf95103/status/2113974706969907527/photo/1",
+              "media_key": "3_2113974690746388480",
+              "start": 141,
+              "url": "https://t.co/285D1LvNUl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113974706969907527",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113974690746388480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 4228,
+          "like_count": 191,
+          "quote_count": 1,
+          "reply_count": 77,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "说实话我还挺喜欢穿小裙子的\n但是我感觉我有这个打扮羞耻症\n不管买多少裙子和漂亮衣服我出门永远是卫衣牛仔裤\n（翻到自己高一试穿裙子的照片有感而发）\n就因为我是梨形所以还蛮自卑的，不敢穿裙子或者露腿的出门\n真的很遗憾吧 就是青春的时候（高中）没有好好穿一些漂亮的衣服拍漂亮的照片这样子 https://t.co/285D1LvNUl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-11-04T06:15:50.000Z",
+        "description": "好想养只猫猫啊//是一个很爱看云拍云的人//很拧巴的人//infp//似乎是个很消极的人//喜欢看大家的碎碎念日常//喜欢到处跑去评论//欲窥天地                           匿名信箱欢迎提问~https://t.co/d5X5RjhXaU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/siperistic53283",
+                "end": 132,
+                "expanded_url": "http://ngl.link/siperistic53283",
+                "start": 109,
+                "url": "https://t.co/d5X5RjhXaU"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "google.com",
+                "end": 23,
+                "expanded_url": "http://www.google.com",
+                "start": 0,
+                "url": "https://t.co/wHF6m2Z9XX"
+              }
+            ]
+          }
+        },
+        "id": "1191237542797959168",
+        "is_identity_verified": false,
+        "location": "星河",
+        "most_recent_tweet_id": "2114216420888449426",
+        "name": "Siper",
+        "pinned_tweet_id": "1851481166446199274",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1191237542797959168/1619494751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1801275991010299905/UGGAiw5g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 706,
+          "like_count": 3218,
+          "listed_count": 3,
+          "media_count": 676,
+          "tweet_count": 8694
+        },
+        "url": "https://t.co/wHF6m2Z9XX",
+        "username": "Siperistic",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-02T13:07:56.000Z",
+        "description": "该用户是一只小狗\n00年左右我出生啦\n欢迎和我聊天呀www\n匿名提问：https://t.co/4uwH7MjQh8",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ooo25819",
+                "end": 58,
+                "expanded_url": "https://ngl.link/ooo25819",
+                "start": 35,
+                "url": "https://t.co/4uwH7MjQh8"
+              }
+            ]
+          }
+        },
+        "id": "1808125414503862272",
+        "is_identity_verified": false,
+        "location": "Kitami-shi, Hokkaidō",
+        "most_recent_tweet_id": "2114208177348894930",
+        "name": "ooo",
+        "pinned_tweet_id": "2110554116846187005",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1808125414503862272/1791818695",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109667254858366977/Rc8zFqok_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 287,
+          "following_count": 13,
+          "like_count": 515,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 353
+        },
+        "url": "",
+        "username": "bGlIg1YXPf95103",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

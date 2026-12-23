@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107508380407623683",
+        "3_2107508380395040775",
+        "3_2107508380696977408"
+      ]
+    },
+    "author_id": "1191237542797959168",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2107508429380317464",
+    "created_at": "2026-10-06T16:28:59.000Z",
+    "display_text_range": [
+      0,
+      154
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T17:28:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107508429380317464"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/EMsak92GjU",
+          "end": 178,
+          "expanded_url": "https://x.com/Siperistic/status/2107508429380317464/photo/1",
+          "media_key": "3_2107508380407623683",
+          "start": 155,
+          "url": "https://t.co/EMsak92GjU"
+        },
+        {
+          "display_url": "pic.x.com/EMsak92GjU",
+          "end": 178,
+          "expanded_url": "https://x.com/Siperistic/status/2107508429380317464/photo/1",
+          "media_key": "3_2107508380395040775",
+          "start": 155,
+          "url": "https://t.co/EMsak92GjU"
+        },
+        {
+          "display_url": "pic.x.com/EMsak92GjU",
+          "end": 178,
+          "expanded_url": "https://x.com/Siperistic/status/2107508429380317464/photo/1",
+          "media_key": "3_2107508380696977408",
+          "start": 155,
+          "url": "https://t.co/EMsak92GjU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107508429380317464",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107508380407623683"
+      },
+      {
+        "media_key": "3_2107508380395040775"
+      },
+      {
+        "media_key": "3_2107508380696977408"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "day11 昆明 10.6\n今天逛了人文景点\n陆军讲武堂-云南大学-西南联大\n最有感触的算是西南联大了吧\n了解到了那时候的艰难岁月\n下午去滇池旁吹冷风\n灰蒙蒙的天什么都拍不出来\n感官上就是一个大湖吧\np1加了滤镜救了一下\np2晨曦豆花米线 闻着很香吃起来不算惊艳\np3麒麟大口茶 店里只卖这一款，糯香我很喜欢 https://t.co/EMsak92GjU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2107508380407623683",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT9ftLda8AMPRt-.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2107508380395040775",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT9ftLaa8AcEfw4.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2107508380696977408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT9ftMiaIAAhXRe.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107508380407623683",
+            "3_2107508380395040775",
+            "3_2107508380696977408"
+          ]
+        },
+        "author_id": "1191237542797959168",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2107508429380317464",
+        "created_at": "2026-10-06T16:28:59.000Z",
+        "display_text_range": [
+          0,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T17:28:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107508429380317464"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EMsak92GjU",
+              "end": 178,
+              "expanded_url": "https://x.com/Siperistic/status/2107508429380317464/photo/1",
+              "media_key": "3_2107508380407623683",
+              "start": 155,
+              "url": "https://t.co/EMsak92GjU"
+            },
+            {
+              "display_url": "pic.x.com/EMsak92GjU",
+              "end": 178,
+              "expanded_url": "https://x.com/Siperistic/status/2107508429380317464/photo/1",
+              "media_key": "3_2107508380395040775",
+              "start": 155,
+              "url": "https://t.co/EMsak92GjU"
+            },
+            {
+              "display_url": "pic.x.com/EMsak92GjU",
+              "end": 178,
+              "expanded_url": "https://x.com/Siperistic/status/2107508429380317464/photo/1",
+              "media_key": "3_2107508380696977408",
+              "start": 155,
+              "url": "https://t.co/EMsak92GjU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107508429380317464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107508380407623683"
+          },
+          {
+            "media_key": "3_2107508380395040775"
+          },
+          {
+            "media_key": "3_2107508380696977408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "day11 昆明 10.6\n今天逛了人文景点\n陆军讲武堂-云南大学-西南联大\n最有感触的算是西南联大了吧\n了解到了那时候的艰难岁月\n下午去滇池旁吹冷风\n灰蒙蒙的天什么都拍不出来\n感官上就是一个大湖吧\np1加了滤镜救了一下\np2晨曦豆花米线 闻着很香吃起来不算惊艳\np3麒麟大口茶 店里只卖这一款，糯香我很喜欢 https://t.co/EMsak92GjU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-11-04T06:15:50.000Z",
+        "description": "好想养只猫猫啊//是一个很爱看云拍云的人//很拧巴的人//infp//似乎是个很消极的人//喜欢看大家的碎碎念日常//喜欢到处跑去评论//欲窥天地                           匿名信箱欢迎提问~https://t.co/d5X5RjhXaU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/siperistic53283",
+                "end": 132,
+                "expanded_url": "http://ngl.link/siperistic53283",
+                "start": 109,
+                "url": "https://t.co/d5X5RjhXaU"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "google.com",
+                "end": 23,
+                "expanded_url": "http://www.google.com",
+                "start": 0,
+                "url": "https://t.co/wHF6m2Z9XX"
+              }
+            ]
+          }
+        },
+        "id": "1191237542797959168",
+        "is_identity_verified": false,
+        "location": "星河",
+        "most_recent_tweet_id": "2107508429380317464",
+        "name": "Siper",
+        "pinned_tweet_id": "1851481166446199274",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1191237542797959168/1619494751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1801275991010299905/UGGAiw5g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 314,
+          "following_count": 694,
+          "like_count": 2817,
+          "listed_count": 3,
+          "media_count": 649,
+          "tweet_count": 8286
+        },
+        "url": "https://t.co/wHF6m2Z9XX",
+        "username": "Siperistic",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

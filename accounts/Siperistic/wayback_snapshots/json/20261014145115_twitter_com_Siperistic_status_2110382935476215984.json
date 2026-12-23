@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1191237542797959168",
+    "conversation_id": "2110297306373484817",
+    "created_at": "2026-10-14T14:51:15.000Z",
+    "display_text_range": [
+      9,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T15:51:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110382935476215984"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2081416489056493568",
+          "start": 0,
+          "username": "mintcuq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110382935476215984",
+    "in_reply_to_user_id": "2081416489056493568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110297306373484817",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mintcuq 那最好的办法就是靠应届生身份考这个海边城市，后面大概越来越难考吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1191237542797959168",
+        "conversation_id": "2110297306373484817",
+        "created_at": "2026-10-14T14:51:15.000Z",
+        "display_text_range": [
+          9,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T15:51:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110382935476215984"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2081416489056493568",
+              "start": 0,
+              "username": "mintcuq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110382935476215984",
+        "in_reply_to_user_id": "2081416489056493568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110297306373484817",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mintcuq 那最好的办法就是靠应届生身份考这个海边城市，后面大概越来越难考吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2081416489056493568",
+        "conversation_id": "2110297306373484817",
+        "created_at": "2026-10-14T09:10:59.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T10:10:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110297306373484817"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110297306373484817",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2048,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好无奈啊，目前对我来说最好的选择就是考公，考公是岗位选择人，但是自己又想留在这个海边城市，不想按需考到哪个地方去，自己好像又没有在一个陌生城市生存下去的能力😔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-11-04T06:15:50.000Z",
+        "description": "好想养只猫猫啊//是一个很爱看云拍云的人//很拧巴的人//infp//似乎是个很消极的人//喜欢看大家的碎碎念日常//喜欢到处跑去评论//欲窥天地                           匿名信箱欢迎提问~https://t.co/d5X5RjhXaU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/siperistic53283",
+                "end": 132,
+                "expanded_url": "http://ngl.link/siperistic53283",
+                "start": 109,
+                "url": "https://t.co/d5X5RjhXaU"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "google.com",
+                "end": 23,
+                "expanded_url": "http://www.google.com",
+                "start": 0,
+                "url": "https://t.co/wHF6m2Z9XX"
+              }
+            ]
+          }
+        },
+        "id": "1191237542797959168",
+        "is_identity_verified": false,
+        "location": "星河",
+        "most_recent_tweet_id": "2110382935476215984",
+        "name": "Siper",
+        "pinned_tweet_id": "1851481166446199274",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1191237542797959168/1619494751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1801275991010299905/UGGAiw5g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 319,
+          "following_count": 706,
+          "like_count": 3012,
+          "listed_count": 3,
+          "media_count": 660,
+          "tweet_count": 8496
+        },
+        "url": "https://t.co/wHF6m2Z9XX",
+        "username": "Siperistic",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-26T16:31:36.000Z",
+        "description": "",
+        "id": "2081416489056493568",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110371171300720982",
+        "name": "mint",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109471484209229824/tSD6MrbS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 52,
+          "following_count": 83,
+          "like_count": 425,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 49
+        },
+        "url": "",
+        "username": "mintcuq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

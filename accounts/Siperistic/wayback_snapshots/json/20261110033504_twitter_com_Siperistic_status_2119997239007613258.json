@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1191237542797959168",
+    "conversation_id": "2119988193361858588",
+    "created_at": "2026-11-10T03:35:04.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T04:35:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119997239007613258"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1549595410116890626",
+          "start": 0,
+          "username": "Kira96758231"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119997239007613258",
+    "in_reply_to_user_id": "1549595410116890626",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119988193361858588",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kira96758231 正态分布hhh"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1191237542797959168",
+        "conversation_id": "2119988193361858588",
+        "created_at": "2026-11-10T03:35:04.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T04:35:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119997239007613258"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1549595410116890626",
+              "start": 0,
+              "username": "Kira96758231"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119997239007613258",
+        "in_reply_to_user_id": "1549595410116890626",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119988193361858588",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kira96758231 正态分布hhh"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1549595410116890626",
+        "conversation_id": "2119988193361858588",
+        "created_at": "2026-11-10T02:59:07.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T03:59:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119988193361858588"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119988193361858588",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 83,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "概统老师上课怎么一直在说正太 我怎么没看到"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-11-04T06:15:50.000Z",
+        "description": "好想养只猫猫啊//是一个很爱看云拍云的人//很拧巴的人//infp//似乎是个很消极的人//喜欢看大家的碎碎念日常//喜欢到处跑去评论//欲窥天地 匿名信箱欢迎提问~ https://t.co/Nm3yCUwEqk",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/siper39724",
+                "end": 107,
+                "expanded_url": "https://ngl.link/siper39724",
+                "start": 84,
+                "url": "https://t.co/Nm3yCUwEqk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "google.com",
+                "end": 23,
+                "expanded_url": "http://www.google.com",
+                "start": 0,
+                "url": "https://t.co/wHF6m2YC8p"
+              }
+            ]
+          }
+        },
+        "id": "1191237542797959168",
+        "is_identity_verified": false,
+        "location": "星河",
+        "most_recent_tweet_id": "2119997239007613258",
+        "name": "Siper",
+        "pinned_tweet_id": "2118724118405345614",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1191237542797959168/1619494751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1801275991010299905/UGGAiw5g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 332,
+          "following_count": 722,
+          "like_count": 3610,
+          "listed_count": 3,
+          "media_count": 693,
+          "tweet_count": 9057
+        },
+        "url": "https://t.co/wHF6m2YC8p",
+        "username": "Siperistic",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-20T03:22:14.000Z",
+        "description": "这里是白羽/妙乌/随你怎么叫\n嗯除了碎碎念就是碎碎念\n女｜异性恋｜switch｜1/4i｜宅宅｜精神状态崩坏\n随缘互关\n大笨狗@Hayate4g",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 63,
+                "username": "Hayate4g"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kirauuuu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kirauuuu",
+                "start": 0,
+                "url": "https://t.co/8JxkplkES2"
+              }
+            ]
+          }
+        },
+        "id": "1549595410116890626",
+        "is_identity_verified": false,
+        "location": "请找我玩→",
+        "most_recent_tweet_id": "2119995703338659991",
+        "name": "妙乌",
+        "pinned_tweet_id": "2117894844014317949",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1549595410116890626/1793433653",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081325351347822592/EkFaV61i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89,
+          "following_count": 128,
+          "like_count": 433,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 454
+        },
+        "url": "https://t.co/8JxkplkES2",
+        "username": "Kira96758231",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

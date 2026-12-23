@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1191237542797959168",
+    "conversation_id": "2116772619366301928",
+    "created_at": "2026-11-01T10:56:08.000Z",
+    "display_text_range": [
+      13,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T11:56:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116846747247128716"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1968314675369799680",
+          "start": 0,
+          "username": "MeiLeeo0917"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116846747247128716",
+    "in_reply_to_user_id": "1968314675369799680",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116772619366301928",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MeiLeeo0917 老头保送四强了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 418,
+        "media_key": "16_2116772579218489344",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HWBJchabAAAIQ1c.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HWBJchabAAAIQ1c.mp4"
+          }
+        ],
+        "width": 240
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1191237542797959168",
+        "conversation_id": "2116772619366301928",
+        "created_at": "2026-11-01T10:56:08.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:56:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116846747247128716"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1968314675369799680",
+              "start": 0,
+              "username": "MeiLeeo0917"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116846747247128716",
+        "in_reply_to_user_id": "1968314675369799680",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116772619366301928",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MeiLeeo0917 老头保送四强了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2116772579218489344"
+          ]
+        },
+        "author_id": "1968314675369799680",
+        "conversation_id": "2116772619366301928",
+        "created_at": "2026-11-01T06:01:34.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T07:01:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116772619366301928"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Dv1bQ71PnH",
+              "end": 84,
+              "expanded_url": "https://x.com/MeiLeeo0917/status/2116772619366301928/photo/1",
+              "media_key": "16_2116772579218489344",
+              "start": 61,
+              "url": "https://t.co/Dv1bQ71PnH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116772619366301928",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2116772579218489344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1800,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不懂就问，你们撸批那个赛程持续一个月，每周打两天营销五天，最后看一个韩国老头第N次夺冠的宝藏赛事现在把老头护送到哪里了？ https://t.co/Dv1bQ71PnH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-11-04T06:15:50.000Z",
+        "description": "好想养只猫猫啊//是一个很爱看云拍云的人//很拧巴的人//infp//似乎是个很消极的人//喜欢看大家的碎碎念日常//喜欢到处跑去评论//欲窥天地                           匿名信箱欢迎提问~https://t.co/d5X5RjhXaU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/siperistic53283",
+                "end": 132,
+                "expanded_url": "http://ngl.link/siperistic53283",
+                "start": 109,
+                "url": "https://t.co/d5X5RjhXaU"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "google.com",
+                "end": 23,
+                "expanded_url": "http://www.google.com",
+                "start": 0,
+                "url": "https://t.co/wHF6m2Z9XX"
+              }
+            ]
+          }
+        },
+        "id": "1191237542797959168",
+        "is_identity_verified": false,
+        "location": "星河",
+        "most_recent_tweet_id": "2116846747247128716",
+        "name": "Siper",
+        "pinned_tweet_id": "1851481166446199274",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1191237542797959168/1619494751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1801275991010299905/UGGAiw5g_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 717,
+          "like_count": 3437,
+          "listed_count": 3,
+          "media_count": 684,
+          "tweet_count": 8881
+        },
+        "url": "https://t.co/wHF6m2Z9XX",
+        "username": "Siperistic",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-17T14:02:49.000Z",
+        "description": "过去软弱的我已经似了，现在的我是更软糯香甜可口美味的我owo\nhttps://t.co/G2rCsTN9qU",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/meileeoo0917",
+                "end": 54,
+                "expanded_url": "https://ngl.link/meileeoo0917",
+                "start": 31,
+                "url": "https://t.co/G2rCsTN9qU"
+              }
+            ]
+          }
+        },
+        "id": "1968314675369799680",
+        "is_identity_verified": false,
+        "location": "喵喵星球",
+        "most_recent_tweet_id": "2116772619366301928",
+        "name": "哈基米德",
+        "pinned_tweet_id": "2103174911741264277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1968314675369799680/1787423919",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111527598778163201/uVnnJknR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1130,
+          "following_count": 227,
+          "like_count": 1343,
+          "listed_count": 0,
+          "media_count": 122,
+          "tweet_count": 333
+        },
+        "url": "",
+        "username": "MeiLeeo0917",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
